@@ -17,7 +17,7 @@ I am passionate about <b>real-world impact, technical rigor, and designing ethic
 
 <h2>🌍 My Mission</h2>
 <p>
-<b>To design secure, scalable, and intelligent backend systems that power solutions for the world's toughest challenges—data privacy, cybersecurity, humanitarian innovation, and ethical AI.</b>
+<b>To design secure, scalable, and intelligent backend systems that power solutions for the world's toughest challenges data privacy, cybersecurity, humanitarian innovation, and ethical AI.</b>
 </p>
 
 <h2>🚀 Featured Projects</h2>
